@@ -1,0 +1,234 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0" version="29.2.4">
+  <diagram name="Page-1" id="wZ4bEJGT2LLTEEtOKJlm">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h9nAtB5YXbvYEx00palg-3" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="h9nAtB5YXbvYEx00palg-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="start" vertex="1">
+          <mxGeometry height="80" width="120" x="350" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-5" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="h9nAtB5YXbvYEx00palg-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="INPUT CompanyName" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-7" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="h9nAtB5YXbvYEx00palg-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-4" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="INPUT CompanyPhonenumber" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-9" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="h9nAtB5YXbvYEx00palg-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="INPUT Quantity" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-11" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="h9nAtB5YXbvYEx00palg-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-16" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="h9nAtB5YXbvYEx00palg-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-8" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Is Quantity less than 5 or greater than 100?" vertex="1">
+          <mxGeometry height="80" width="80" x="370" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-12" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="570" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-10" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Print &#39;Invalid&#39;" vertex="1">
+          <mxGeometry height="60" width="120" x="510" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" target="h9nAtB5YXbvYEx00palg-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="570" y="420" as="sourcePoint" />
+            <mxPoint x="620" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="450" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="lBrvFYazqxzXyAcQ76xH-1" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="h9nAtB5YXbvYEx00palg-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-15" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="INPUT PriceofSmartphones &#39;You&#39;ve got Basic at £250, Standard at £450 and Superior at £950" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-22" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="h9nAtB5YXbvYEx00palg-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-24" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="884" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-17" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Is the PriceofSmartphones not equal to &#39;Basic&#39; or &#39;Standard&#39; or &#39;Superior?&#39;" vertex="1">
+          <mxGeometry height="80" width="80" x="380" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-20" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-19" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Print &#39;Invalid&#39;" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-21" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="h9nAtB5YXbvYEx00palg-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="660" as="sourcePoint" />
+            <mxPoint x="650" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="460" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-28" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="h9nAtB5YXbvYEx00palg-27" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="960" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-31" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="h9nAtB5YXbvYEx00palg-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-26" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="IF PriceofSmartphones = &#39;Basic&#39;" vertex="1">
+          <mxGeometry height="80" width="80" x="380" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-41" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="1150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-27" parent="1" style="whiteSpace=wrap;html=1;" value="cost= Quantity*250" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="420" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-34" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="h9nAtB5YXbvYEx00palg-33" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-37" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-30" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="IF PriceofSmartphones = &#39;Standard&#39;" vertex="1">
+          <mxGeometry height="80" width="80" x="220" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="300" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-33" parent="1" style="whiteSpace=wrap;html=1;" value="cost=Quantity*450" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="250" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-40" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="h9nAtB5YXbvYEx00palg-39" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="960" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="140" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-39" parent="1" style="whiteSpace=wrap;html=1;" value="cost=Quantity*950" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-2" edge="1" parent="1" source="h9nAtB5YXbvYEx00palg-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="I1v6GDy0FGQbGiiYPuJy-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9nAtB5YXbvYEx00palg-42" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="INPUT Setupoption &#39;Has to be either Option A which costs you £30 per smartphone or Option B at £50 per smartphone" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-4" edge="1" parent="1" source="I1v6GDy0FGQbGiiYPuJy-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="I1v6GDy0FGQbGiiYPuJy-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-9" edge="1" parent="1" source="I1v6GDy0FGQbGiiYPuJy-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="I1v6GDy0FGQbGiiYPuJy-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-1" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Is Setupoption not equal to &#39;Option A&#39; or &#39;Option B&#39;?" vertex="1">
+          <mxGeometry height="80" width="80" x="420" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-5" edge="1" parent="1" source="I1v6GDy0FGQbGiiYPuJy-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="1170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-3" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Print &#39;Invalid&#39;" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="1270" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" target="h9nAtB5YXbvYEx00palg-42" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="1180" as="sourcePoint" />
+            <mxPoint x="650" y="1130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="490" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-13" edge="1" parent="1" source="I1v6GDy0FGQbGiiYPuJy-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="I1v6GDy0FGQbGiiYPuJy-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-16" edge="1" parent="1" source="I1v6GDy0FGQbGiiYPuJy-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="1430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-8" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Is Setupoption equal to &#39;Option A&#39;?" vertex="1">
+          <mxGeometry height="80" width="80" x="420" y="1390" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="450" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-20" edge="1" parent="1" source="I1v6GDy0FGQbGiiYPuJy-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="I1v6GDy0FGQbGiiYPuJy-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-12" parent="1" style="whiteSpace=wrap;html=1;" value="Totalcost=Cost+(30*Quantity)" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="1510" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="450" y="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-21" edge="1" parent="1" source="I1v6GDy0FGQbGiiYPuJy-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="1690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Totalcost=Cost+(50*Quantity)" vertex="1">
+          <mxGeometry height="60" width="120" x="220" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="360" y="1390" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-19" parent="1" style="whiteSpace=wrap;html=1;" value="Totalcostwvat=Totalcost+Totalcost*20%)" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="1650" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" target="I1v6GDy0FGQbGiiYPuJy-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="280" y="1690" as="sourcePoint" />
+            <mxPoint x="340" y="1640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lBrvFYazqxzXyAcQ76xH-3" edge="1" parent="1" source="I1v6GDy0FGQbGiiYPuJy-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="lBrvFYazqxzXyAcQ76xH-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-23" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Print &#39;Hi&#39;, CompanyName, &#39;whose number is&#39;, CompanyPhonenumber. The quantity of smartphones you&#39;ve requested is Quantity. You&#39;ve requested for the PriceofSmartphones type which each costs Cost/Quantity and altogether costs COst. You&#39;ve picked Setuoption as your set up option. Your setupoption costs ((Total-Cost)/Quantity) per smartphone and (Totalcost-COst) altogether. In total you have to pay Totalcost with 205 in vat, making the final cost Totalcostwvat" vertex="1">
+          <mxGeometry height="60" width="120" x="410" y="1970" as="geometry" />
+        </mxCell>
+        <mxCell id="I1v6GDy0FGQbGiiYPuJy-24" edge="1" parent="1" source="I1v6GDy0FGQbGiiYPuJy-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.415;entryY=-0.027;entryDx=0;entryDy=0;entryPerimeter=0;" target="I1v6GDy0FGQbGiiYPuJy-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lBrvFYazqxzXyAcQ76xH-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="135" x="425" y="2250" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
